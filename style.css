@@ -1,0 +1,39 @@
+
+
+body {
+    font-family: Verdana, serif; 
+    background-color: #4a244b; 
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    color: #b09600;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #379e00; 
+    font-style: italic;
+}
+
+mark {
+    background-color: #ffb700; 
+    text-decoration: underline;
+    padding: 2px 5px;
+    border-radius: 3px;
+    color: #fff;
+}
+
+img {
+    width: 450px;
+    max-width: 95%; 
+    height: auto;
+    margin: 20px 0; 
+    border: 2px solid #fff; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px #fff; 
+}
